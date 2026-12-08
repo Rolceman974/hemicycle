@@ -16,7 +16,7 @@ window.HEMI_ABOUT = {
     sections: [
       { id: 'projet', t: 'Le projet', h: `
         <p>Hemicycle rend lisibles les votes du Parlement européen. Chaque vote nominatif est présenté en langage courant, avec le détail de ce qu’ont voté les 720 eurodéputés, les groupes politiques, les pays et les partis nationaux.</p>
-        <p>Le site est un projet indépendant, créé par Semih Biondolillo, étudiant en sciences politiques à Liège. Il est gratuit, sans publicité et ne demande aucun compte. Site indépendant, non affilié au Parlement européen ni à aucun parti politique.</p>` },
+        <p>Le site est un projet indépendant, créé par <a href="https://www.linkedin.com/in/semihbiondolillo" target="_blank" rel="noopener">Semih Biondolillo</a>, étudiant en sciences politiques à Liège. Il est gratuit, sans publicité et ne demande aucun compte. Site indépendant, non affilié au Parlement européen ni à aucun parti politique.</p>` },
       { id: 'methode', t: 'Méthode', h: `
         <dl class="glossary">
           <dt>Votes couverts</dt><dd>Les votes par appel nominal, les seuls où le choix de chaque eurodéputé est enregistré. Les votes à main levée n’y figurent pas.</dd>
@@ -56,7 +56,7 @@ window.HEMI_ABOUT = {
     sections: [
       { id: 'projet', t: 'The project', h: `
         <p>Hemicycle makes European Parliament votes readable. Every roll-call vote is presented in plain language, with how the 720 MEPs, the political groups, the countries and the national parties voted.</p>
-        <p>The site is an independent project created by Semih Biondolillo, a political science student in Liège. It is free, ad-free and needs no account. Independent site, not affiliated with the European Parliament or with any political party.</p>` },
+        <p>The site is an independent project created by <a href="https://www.linkedin.com/in/semihbiondolillo" target="_blank" rel="noopener">Semih Biondolillo</a>, a political science student in Liège. It is free, ad-free and needs no account. Independent site, not affiliated with the European Parliament or with any political party.</p>` },
       { id: 'methode', t: 'Method', h: `
         <dl class="glossary">
           <dt>Votes covered</dt><dd>Roll-call votes, the only ones in which each MEP’s choice is recorded. Votes by show of hands are not included.</dd>
@@ -96,7 +96,7 @@ window.HEMI_ABOUT = {
     sections: [
       { id: 'projet', t: 'Het project', h: `
         <p>Hemicycle maakt de stemmingen van het Europees Parlement leesbaar. Elke hoofdelijke stemming wordt in gewone taal voorgesteld, met hoe de 720 Europarlementsleden, de fracties, de landen en de nationale partijen stemden.</p>
-        <p>De site is een onafhankelijk project van Semih Biondolillo, student politieke wetenschappen in Luik. Ze is gratis, zonder reclame en vraagt geen account. Onafhankelijke site, niet verbonden aan het Europees Parlement of aan een politieke partij.</p>` },
+        <p>De site is een onafhankelijk project van <a href="https://www.linkedin.com/in/semihbiondolillo" target="_blank" rel="noopener">Semih Biondolillo</a>, student politieke wetenschappen in Luik. Ze is gratis, zonder reclame en vraagt geen account. Onafhankelijke site, niet verbonden aan het Europees Parlement of aan een politieke partij.</p>` },
       { id: 'methode', t: 'Methode', h: `
         <dl class="glossary">
           <dt>Behandelde stemmingen</dt><dd>Hoofdelijke stemmingen, de enige waarbij de keuze van elk lid wordt geregistreerd. Stemmingen bij handopsteking zijn niet opgenomen.</dd>

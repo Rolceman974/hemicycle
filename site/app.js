@@ -4152,6 +4152,7 @@
     dlg.showModal ? dlg.showModal() : dlg.setAttribute('open', '');
   });
 
+  const LI_ICON = '<svg class="li-ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>';
   // pied de page : « Un projet de Semih Biondolillo » ouvre une petite fenêtre « Qui est derrière Hemicycle ? »
   document.addEventListener('click', (e) => {
     if (!e.target.closest('[data-author]')) return;
@@ -4166,11 +4167,14 @@
     const mail = window.HEMI_CONTACT;
     dlg.innerHTML = `<div class="idl-in">
       <button type="button" class="who-x" data-close aria-label="${esc(t('close'))}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15"/></svg></button>
-      <div class="who-head"><span class="who-av" aria-hidden="true">SB</span><span><b>Semih Biondolillo</b><small>${esc(t('whoRole'))}</small></span></div>
+      <div class="who-head"><span class="who-av" aria-hidden="true">SB<img src="semih.jpg" alt="" width="64" height="64" decoding="async" onerror="this.remove()"></span><span><b>Semih Biondolillo</b><small>${esc(t('whoRole'))}</small></span></div>
       <h2 class="h3" id="who-t">${esc(t('whoTitle'))}</h2>
       <p class="who-p">${esc(t('whoText'))}</p>
       <a class="btn primary" href="#/a-propos" data-close>${esc(t('whoMore'))}</a>
-      ${mail ? `<a class="btn" href="mailto:${esc(mail)}">${esc(t('whoContact'))}</a>` : ''}
+      <div class="who-links">
+        <a class="btn" href="https://www.linkedin.com/in/semihbiondolillo" target="_blank" rel="noopener">${LI_ICON}${esc(t('whoLinkedin'))}</a>
+        ${mail ? `<a class="btn" href="mailto:${esc(mail)}">${esc(t('whoContact'))}</a>` : ''}
+      </div>
     </div>`;
     dlg.showModal ? dlg.showModal() : dlg.setAttribute('open', '');
   });
