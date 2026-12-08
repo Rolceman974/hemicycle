@@ -15,8 +15,22 @@ window.HEMI_ABOUT = {
     contact: 'Contact',
     sections: [
       { id: 'projet', t: 'Le projet', h: `
-        <p>Hemicycle rend lisibles les votes du Parlement européen. Chaque vote nominatif est présenté en langage courant, avec le détail de ce qu’ont voté les 720 eurodéputés, les groupes politiques, les pays et les partis nationaux.</p>
-        <p>Le site est un projet indépendant, créé par <a href="https://www.linkedin.com/in/semihbiondolillo" target="_blank" rel="noopener">Semih Biondolillo</a>, étudiant en sciences politiques à Liège. Il est gratuit, sans publicité et ne demande aucun compte. Site indépendant, non affilié au Parlement européen ni à aucun parti politique.</p>` },
+        <p>Le Parlement européen vote chaque mois des textes qui nous concernent tous : climat, agriculture, numérique, migration, défense, budget… Pourtant, presque personne ne sait qui a voté quoi. Hemicycle rend ces votes lisibles : chaque vote nominatif est présenté en langage courant, avec le détail de ce qu’ont voté les 720 eurodéputés, les groupes politiques, les pays et les partis nationaux.</p>
+        <h3 class="h3">Ce que vous trouverez sur le site</h3>
+        <ul class="about-list">
+          <li><b>Les votes, expliqués</b> : pour chaque vote, le sujet en langage courant, le résultat, l’hémicycle siège par siège et, pour les textes importants ou complexes, une explication détaillée (le contexte, ce que prévoit le texte, ce qui était voté).</li>
+          <li><b>Une fiche par eurodéputé</b> : tous ses votes, sa présence, sa fidélité à son groupe, son parcours et les textes sur lesquels il s’est écarté de son groupe.</li>
+          <li><b>Les groupes, les pays et les partis</b> : leur cohésion, qui vote avec qui, et pour chaque parti national ses élus et les votes où il s’est divisé.</li>
+          <li><b>Les thèmes</b> : tous les votes classés par sujet, du climat à la politique étrangère.</li>
+          <li><b>Les sessions plénières</b> : la prochaine session et son ordre du jour, le calendrier de l’année et le bilan de chaque session passée.</li>
+          <li><b>Le Parlement expliqué</b> : un guide pour comprendre comment fonctionne le Parlement européen et comment une loi européenne est adoptée.</li>
+          <li><b>Qui me ressemble ?</b> : un test pour prendre position sur de vrais votes et découvrir les groupes, les partis et les eurodéputés qui votent comme vous.</li>
+          <li><b>Comparer et suivre</b> : comparer deux eurodéputés, suivre des élus, des partis ou des thèmes et retrouver leurs nouveaux votes, ou s’abonner aux flux RSS.</li>
+          <li><b>Les archives</b> : les votes de la législature précédente (2019–2024).</li>
+        </ul>
+        <p>Le site existe en français, en néerlandais et en anglais. Les votes sont mis à jour chaque semaine, l’agenda des sessions chaque jour.</p>
+        <h3 class="h3">Qui est derrière Hemicycle ?</h3>
+        <p>Le site est un projet indépendant, créé par <a href="https://www.linkedin.com/in/semihbiondolillo" target="_blank" rel="noopener">Semih Biondolillo</a>, étudiant en sciences politiques à l’Université de Liège. Il est gratuit, sans publicité et ne demande aucun compte. Site indépendant, non affilié au Parlement européen ni à aucun parti politique.</p>` },
       { id: 'methode', t: 'Méthode', h: `
         <dl class="glossary">
           <dt>Votes couverts</dt><dd>Les votes par appel nominal, les seuls où le choix de chaque eurodéputé est enregistré. Les votes à main levée n’y figurent pas.</dd>
@@ -55,8 +69,22 @@ window.HEMI_ABOUT = {
     contact: 'Contact',
     sections: [
       { id: 'projet', t: 'The project', h: `
-        <p>Hemicycle makes European Parliament votes readable. Every roll-call vote is presented in plain language, with how the 720 MEPs, the political groups, the countries and the national parties voted.</p>
-        <p>The site is an independent project created by <a href="https://www.linkedin.com/in/semihbiondolillo" target="_blank" rel="noopener">Semih Biondolillo</a>, a political science student in Liège. It is free, ad-free and needs no account. Independent site, not affiliated with the European Parliament or with any political party.</p>` },
+        <p>Every month, the European Parliament votes on texts that affect us all: climate, farming, digital, migration, defence, the budget… Yet hardly anyone knows who voted for what. Hemicycle makes these votes readable: every roll-call vote is presented in plain language, with how the 720 MEPs, the political groups, the countries and the national parties voted.</p>
+        <h3 class="h3">What you will find on the site</h3>
+        <ul class="about-list">
+          <li><b>Votes, explained</b>: for each vote, the subject in plain language, the result, the chamber seat by seat and, for important or complex texts, a detailed explanation (the background, what the text does, what was being voted on).</li>
+          <li><b>A page for every MEP</b>: all their votes, attendance, loyalty to their group, background and the texts on which they broke with their group.</li>
+          <li><b>Groups, countries and parties</b>: their cohesion, who votes with whom, and for each national party its MEPs and the votes on which it split.</li>
+          <li><b>Topics</b>: every vote sorted by subject, from climate to foreign policy.</li>
+          <li><b>Plenary sessions</b>: the next session and its agenda, the calendar of the year and a review of every past session.</li>
+          <li><b>Parliament explained</b>: a guide to how the European Parliament works and how an EU law is passed.</li>
+          <li><b>Who matches me?</b>: a test to take a stand on real votes and find the groups, parties and MEPs who vote like you.</li>
+          <li><b>Compare and follow</b>: compare two MEPs, follow MEPs, parties or topics and see their new votes, or subscribe to the RSS feeds.</li>
+          <li><b>Archives</b>: the votes of the previous term (2019–2024).</li>
+        </ul>
+        <p>The site is available in French, Dutch and English. Votes are updated every week, the session agenda every day.</p>
+        <h3 class="h3">Who is behind Hemicycle?</h3>
+        <p>The site is an independent project created by <a href="https://www.linkedin.com/in/semihbiondolillo" target="_blank" rel="noopener">Semih Biondolillo</a>, a political science student at the University of Liège. It is free, ad-free and needs no account. Independent site, not affiliated with the European Parliament or with any political party.</p>` },
       { id: 'methode', t: 'Method', h: `
         <dl class="glossary">
           <dt>Votes covered</dt><dd>Roll-call votes, the only ones in which each MEP’s choice is recorded. Votes by show of hands are not included.</dd>
@@ -95,8 +123,22 @@ window.HEMI_ABOUT = {
     contact: 'Contact',
     sections: [
       { id: 'projet', t: 'Het project', h: `
-        <p>Hemicycle maakt de stemmingen van het Europees Parlement leesbaar. Elke hoofdelijke stemming wordt in gewone taal voorgesteld, met hoe de 720 Europarlementsleden, de fracties, de landen en de nationale partijen stemden.</p>
-        <p>De site is een onafhankelijk project van <a href="https://www.linkedin.com/in/semihbiondolillo" target="_blank" rel="noopener">Semih Biondolillo</a>, student politieke wetenschappen in Luik. Ze is gratis, zonder reclame en vraagt geen account. Onafhankelijke site, niet verbonden aan het Europees Parlement of aan een politieke partij.</p>` },
+        <p>Het Europees Parlement stemt elke maand over teksten die ons allemaal aangaan: klimaat, landbouw, digitaal, migratie, defensie, de begroting… Toch weet bijna niemand wie wat heeft gestemd. Hemicycle maakt die stemmingen leesbaar: elke hoofdelijke stemming wordt in gewone taal voorgesteld, met hoe de 720 Europarlementsleden, de fracties, de landen en de nationale partijen hebben gestemd.</p>
+        <h3 class="h3">Wat u op de site vindt</h3>
+        <ul class="about-list">
+          <li><b>Stemmingen, uitgelegd</b>: voor elke stemming het onderwerp in gewone taal, de uitslag, het halfrond zetel per zetel en, voor belangrijke of complexe teksten, een uitgebreide uitleg (de context, wat de tekst inhoudt, waarover werd gestemd).</li>
+          <li><b>Een fiche per Europarlementslid</b>: al zijn of haar stemmen, aanwezigheid, trouw aan de fractie, loopbaan en de teksten waarbij hij of zij van de fractie afweek.</li>
+          <li><b>Fracties, landen en partijen</b>: hun samenhang, wie met wie stemt, en per nationale partij haar verkozenen en de stemmingen waarbij ze verdeeld was.</li>
+          <li><b>Thema’s</b>: alle stemmingen per onderwerp, van klimaat tot buitenlands beleid.</li>
+          <li><b>Plenaire vergaderingen</b>: de volgende vergadering en haar agenda, de kalender van het jaar en een overzicht van elke voorbije vergadering.</li>
+          <li><b>Het Parlement uitgelegd</b>: een gids over hoe het Europees Parlement werkt en hoe een Europese wet tot stand komt.</li>
+          <li><b>Wie lijkt op mij?</b>: een test om standpunt in te nemen over echte stemmingen en te ontdekken welke fracties, partijen en Europarlementsleden stemmen zoals u.</li>
+          <li><b>Vergelijken en volgen</b>: twee Europarlementsleden vergelijken, verkozenen, partijen of thema’s volgen en hun nieuwe stemmen terugvinden, of u abonneren op de RSS-feeds.</li>
+          <li><b>Archief</b>: de stemmingen van de vorige zittingsperiode (2019–2024).</li>
+        </ul>
+        <p>De site bestaat in het Frans, het Nederlands en het Engels. De stemmingen worden elke week bijgewerkt, de agenda van de vergaderingen elke dag.</p>
+        <h3 class="h3">Wie zit er achter Hemicycle?</h3>
+        <p>De site is een onafhankelijk project van <a href="https://www.linkedin.com/in/semihbiondolillo" target="_blank" rel="noopener">Semih Biondolillo</a>, student politieke wetenschappen aan de Universiteit van Luik. Ze is gratis, zonder reclame en vraagt geen account. Onafhankelijke site, niet verbonden aan het Europees Parlement of aan een politieke partij.</p>` },
       { id: 'methode', t: 'Methode', h: `
         <dl class="glossary">
           <dt>Behandelde stemmingen</dt><dd>Hoofdelijke stemmingen, de enige waarbij de keuze van elk lid wordt geregistreerd. Stemmingen bij handopsteking zijn niet opgenomen.</dd>
