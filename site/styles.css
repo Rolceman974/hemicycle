@@ -1764,3 +1764,17 @@ main:has(.home-hero) + .footer { margin-top: 48px; }
 .wk-prog li { position: relative; padding: 0 0 6px 16px; font-size: 14.5px; line-height: 1.4; color: rgba(255, 255, 255, .9); }
 .wk-prog li::before { content: ""; position: absolute; left: 0; top: 7px; width: 6px; height: 6px; border-radius: 50%; background: #F5C400; }
 @media (max-width: 600px) { .week-next .wk-art { width: 150px; opacity: .1; } .wk-prog { max-width: none; } }
+
+/* page d'un parti : ses eurodéputés, une carte par élu, les unes sous les autres */
+.party-meps { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; max-width: 760px; }
+.pm-card { display: flex; align-items: center; gap: 16px; padding: 14px 18px; border: 1px solid var(--rule); border-radius: 14px; background: var(--card, var(--bg)); color: var(--ink); text-decoration: none; transition: border-color .15s, box-shadow .15s, transform .15s; }
+.pm-card:hover { border-color: var(--accent); box-shadow: 0 6px 20px rgba(11, 31, 77, .08); transform: translateY(-1px); text-decoration: none; }
+.pm-card .photo { width: 64px; height: 64px; font-size: 18px; }
+.pm-txt { display: flex; flex-direction: column; gap: 3px; min-width: 0; flex: 1; }
+.pm-txt > b { font-size: 18px; line-height: 1.25; }
+.pm-txt > small { color: var(--muted); font-size: 14px; display: inline-flex; align-items: center; gap: 6px; }
+.pm-stats { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 13.5px; color: var(--muted); margin-top: 2px; }
+.pm-stats b { color: var(--ink); font-weight: 700; }
+.pm-go { color: var(--muted); font-size: 20px; transition: color .15s, transform .15s; }
+.pm-card:hover .pm-go { color: var(--accent); transform: translateX(3px); }
+@media (max-width: 560px) { .pm-card { padding: 12px 14px; gap: 12px; } .pm-card .photo { width: 52px; height: 52px; } .pm-txt > b { font-size: 16.5px; } .pm-go { display: none; } }

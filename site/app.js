@@ -2677,7 +2677,8 @@
     const others = [...new Set(D.members.filter((m) => m.c === c && m.a && realParty(m.p) && m.p !== p).map((m) => m.p))]
       .map((x) => ({ p: x, n: D.members.filter((m) => m.c === c && m.a && m.p === x).length, g: D.members.find((m) => m.c === c && m.a && m.p === x).g }))
       .sort((a, b) => b.n - a.n);
-    const memberLi = (m) => `<li><a href="#/${TP()}depute/${m.id}">${esc(fullName(m))}</a>${m.g !== g ? `<small>${esc(gShort(m.g))}</small>` : ''}</li>`;
+    // une carte par eurodéputé : photo, nom, groupe, présence et fidélité au groupe
+    const memberLi = (m) => `<li><a class="pm-card" href="#/${TP()}depute/${m.id}">${photo(m)}<span class="pm-txt"><b>${esc(fullName(m))}</b><small>${gdot(m.g)}${esc(gLong(m.g))}</small>${m.s ? `<span class="pm-stats"><span>${t('attendance')} <b>${pct(m.s.att)}</b></span><span>${t('loyalty')} <b>${pct(m.s.loy)}</b></span></span>` : ''}</span><span class="pm-go" aria-hidden="true">→</span></a></li>`;
 
     main.innerHTML = `
       ${crumbs(CR.pays(), [`#/${TP()}pays/${c}`, cName(c)])}
@@ -2697,7 +2698,7 @@
       </section>
       <section class="section">
         <div class="section-head"><h2 class="h2">${t('partyMeps')}</h2></div>
-        <ul class="deleg-m">${team.slice().sort((a, b) => a.ln.localeCompare(b.ln)).map(memberLi).join('')}</ul>
+        <ul class="party-meps">${team.slice().sort((a, b) => a.ln.localeCompare(b.ln)).map(memberLi).join('')}</ul>
         ${act.length && all.length > act.length ? `<p class="note">${t('partyFormer')}${col()}${all.filter((m) => !m.a).map((m) => `<a href="#/${TP()}depute/${m.id}">${esc(fullName(m))}</a>`).join(', ')}</p>` : ''}
       </section>
       ${split.length ? `<section class="section">
