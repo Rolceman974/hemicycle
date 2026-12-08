@@ -15,7 +15,7 @@ window.HEMI_ABOUT = {
     contact: 'Contact',
     sections: [
       { id: 'projet', t: 'Le projet', h: `
-        <p>Le Parlement européen vote chaque mois des textes qui nous concernent tous : climat, agriculture, numérique, migration, défense, budget… Pourtant, presque personne ne sait qui a voté quoi. Hemicycle rend ces votes lisibles : chaque vote nominatif est présenté en langage courant, avec le détail de ce qu’ont voté les 720 eurodéputés, les groupes politiques, les pays et les partis nationaux.</p>
+        <p>Le Parlement européen vote chaque mois des textes qui nous concernent tous : climat, agriculture, numérique, migration, défense, budget… Pourtant, presque personne ne sait qui a voté quoi. Hemicycle rend ces votes lisibles : chaque vote nominatif est présenté en langage courant, avec le détail de ce qu’ont voté les 720 eurodéputés actuels, les groupes politiques, les pays et les partis nationaux.</p>
         <h3 class="h3">Ce que vous trouverez sur le site</h3>
         <ul class="about-list">
           <li><b>Les votes, expliqués</b> : pour chaque vote, le sujet en langage courant, le résultat, l’hémicycle siège par siège et, pour les textes importants ou complexes, une explication détaillée (le contexte, ce que prévoit le texte, ce qui était voté).</li>
@@ -26,7 +26,7 @@ window.HEMI_ABOUT = {
           <li><b>Le Parlement expliqué</b> : un guide pour comprendre comment fonctionne le Parlement européen et comment une loi européenne est adoptée.</li>
           <li><b>Qui me ressemble ?</b> : un test pour prendre position sur de vrais votes et découvrir les groupes, les partis et les eurodéputés qui votent comme vous.</li>
           <li><b>Comparer et suivre</b> : comparer deux eurodéputés, suivre des élus, des partis ou des thèmes et retrouver leurs nouveaux votes, ou s’abonner aux flux RSS.</li>
-          <li><b>Les archives</b> : les votes de la législature précédente (2019–2024).</li>
+          <li><b>Les législatures précédentes</b> : la législature 2019–2024 avec ses 1 812 votes finaux et la fiche de chacun de ses 870 eurodéputés, ainsi que la composition du Parlement depuis la première élection directe, en 1979 (groupes politiques, élus et sièges de chaque législature).</li>
         </ul>
         <p>Le site existe en français, en néerlandais et en anglais. Les votes sont mis à jour chaque semaine, l’agenda des sessions chaque jour.</p>
         <h3 class="h3">Qui est derrière Hemicycle ?</h3>
@@ -69,7 +69,7 @@ window.HEMI_ABOUT = {
     contact: 'Contact',
     sections: [
       { id: 'projet', t: 'The project', h: `
-        <p>Every month, the European Parliament votes on texts that affect us all: climate, farming, digital, migration, defence, the budget… Yet hardly anyone knows who voted for what. Hemicycle makes these votes readable: every roll-call vote is presented in plain language, with how the 720 MEPs, the political groups, the countries and the national parties voted.</p>
+        <p>Every month, the European Parliament votes on texts that affect us all: climate, farming, digital, migration, defence, the budget… Yet hardly anyone knows who voted for what. Hemicycle makes these votes readable: every roll-call vote is presented in plain language, with how the 720 current MEPs, the political groups, the countries and the national parties voted.</p>
         <h3 class="h3">What you will find on the site</h3>
         <ul class="about-list">
           <li><b>Votes, explained</b>: for each vote, the subject in plain language, the result, the chamber seat by seat and, for important or complex texts, a detailed explanation (the background, what the text does, what was being voted on).</li>
@@ -80,7 +80,7 @@ window.HEMI_ABOUT = {
           <li><b>Parliament explained</b>: a guide to how the European Parliament works and how an EU law is passed.</li>
           <li><b>Who matches me?</b>: a test to take a stand on real votes and find the groups, parties and MEPs who vote like you.</li>
           <li><b>Compare and follow</b>: compare two MEPs, follow MEPs, parties or topics and see their new votes, or subscribe to the RSS feeds.</li>
-          <li><b>Archives</b>: the votes of the previous term (2019–2024).</li>
+          <li><b>Previous terms</b>: the 2019–2024 term with its 1,812 final votes and a page for each of its 870 MEPs, as well as the make-up of Parliament since the first direct election in 1979 (political groups, members and seats of every term).</li>
         </ul>
         <p>The site is available in French, Dutch and English. Votes are updated every week, the session agenda every day.</p>
         <h3 class="h3">Who is behind Hemicycle?</h3>
@@ -123,7 +123,7 @@ window.HEMI_ABOUT = {
     contact: 'Contact',
     sections: [
       { id: 'projet', t: 'Het project', h: `
-        <p>Het Europees Parlement stemt elke maand over teksten die ons allemaal aangaan: klimaat, landbouw, digitaal, migratie, defensie, de begroting… Toch weet bijna niemand wie wat heeft gestemd. Hemicycle maakt die stemmingen leesbaar: elke hoofdelijke stemming wordt in gewone taal voorgesteld, met hoe de 720 Europarlementsleden, de fracties, de landen en de nationale partijen hebben gestemd.</p>
+        <p>Het Europees Parlement stemt elke maand over teksten die ons allemaal aangaan: klimaat, landbouw, digitaal, migratie, defensie, de begroting… Toch weet bijna niemand wie wat heeft gestemd. Hemicycle maakt die stemmingen leesbaar: elke hoofdelijke stemming wordt in gewone taal voorgesteld, met hoe de 720 huidige Europarlementsleden, de fracties, de landen en de nationale partijen hebben gestemd.</p>
         <h3 class="h3">Wat u op de site vindt</h3>
         <ul class="about-list">
           <li><b>Stemmingen, uitgelegd</b>: voor elke stemming het onderwerp in gewone taal, de uitslag, het halfrond zetel per zetel en, voor belangrijke of complexe teksten, een uitgebreide uitleg (de context, wat de tekst inhoudt, waarover werd gestemd).</li>
@@ -134,7 +134,7 @@ window.HEMI_ABOUT = {
           <li><b>Het Parlement uitgelegd</b>: een gids over hoe het Europees Parlement werkt en hoe een Europese wet tot stand komt.</li>
           <li><b>Wie lijkt op mij?</b>: een test om standpunt in te nemen over echte stemmingen en te ontdekken welke fracties, partijen en Europarlementsleden stemmen zoals u.</li>
           <li><b>Vergelijken en volgen</b>: twee Europarlementsleden vergelijken, verkozenen, partijen of thema’s volgen en hun nieuwe stemmen terugvinden, of u abonneren op de RSS-feeds.</li>
-          <li><b>Archief</b>: de stemmingen van de vorige zittingsperiode (2019–2024).</li>
+          <li><b>Vorige zittingsperiodes</b>: de zittingsperiode 2019–2024 met haar 1.812 eindstemmingen en een fiche voor elk van haar 870 Europarlementsleden, en de samenstelling van het Parlement sinds de eerste rechtstreekse verkiezing in 1979 (fracties, verkozenen en zetels van elke zittingsperiode).</li>
         </ul>
         <p>De site bestaat in het Frans, het Nederlands en het Engels. De stemmingen worden elke week bijgewerkt, de agenda van de vergaderingen elke dag.</p>
         <h3 class="h3">Wie zit er achter Hemicycle?</h3>
