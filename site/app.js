@@ -4152,6 +4152,29 @@
     dlg.showModal ? dlg.showModal() : dlg.setAttribute('open', '');
   });
 
+  // pied de page : « Un projet de Semih Biondolillo » ouvre une petite fenêtre « Qui est derrière Hemicycle ? »
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('[data-author]')) return;
+    e.preventDefault();
+    let dlg = $('#who-dlg');
+    if (!dlg) {
+      dlg = document.createElement('dialog'); dlg.id = 'who-dlg'; dlg.className = 'install-dlg who-dlg';
+      dlg.setAttribute('aria-labelledby', 'who-t');
+      document.body.append(dlg);
+      dlg.addEventListener('click', (ev) => { if (ev.target === dlg || ev.target.closest('[data-close]')) dlg.close(); });
+    }
+    const mail = window.HEMI_CONTACT;
+    dlg.innerHTML = `<div class="idl-in">
+      <button type="button" class="who-x" data-close aria-label="${esc(t('close'))}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15"/></svg></button>
+      <div class="who-head"><span class="who-av" aria-hidden="true">SB</span><span><b>Semih Biondolillo</b><small>${esc(t('whoRole'))}</small></span></div>
+      <h2 class="h3" id="who-t">${esc(t('whoTitle'))}</h2>
+      <p class="who-p">${esc(t('whoText'))}</p>
+      <a class="btn primary" href="#/a-propos" data-close>${esc(t('whoMore'))}</a>
+      ${mail ? `<a class="btn" href="mailto:${esc(mail)}">${esc(t('whoContact'))}</a>` : ''}
+    </div>`;
+    dlg.showModal ? dlg.showModal() : dlg.setAttribute('open', '');
+  });
+
   // mode application (site ajouté à l'écran d'accueil) : barre d'onglets en bas et bouton retour
   function paintAppChrome() {
     const app = isStandalone();

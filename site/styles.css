@@ -1778,3 +1778,19 @@ main:has(.home-hero) + .footer { margin-top: 48px; }
 .pm-go { color: var(--muted); font-size: 20px; transition: color .15s, transform .15s; }
 .pm-card:hover .pm-go { color: var(--accent); transform: translateX(3px); }
 @media (max-width: 560px) { .pm-card { padding: 12px 14px; gap: 12px; } .pm-card .photo { width: 52px; height: 52px; } .pm-txt > b { font-size: 16.5px; } .pm-go { display: none; } }
+
+/* pied de page : signature et fenêtre « Qui est derrière Hemicycle ? » */
+.f-by { white-space: nowrap; }
+.f-author { font: inherit; color: var(--f-ink, inherit); background: none; border: 0; padding: 0; cursor: pointer; font-weight: 700; text-decoration: underline; text-decoration-color: rgba(245, 196, 0, .7); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.f-author:hover { text-decoration-color: #F5C400; }
+.who-dlg .idl-in { position: relative; }
+.who-x { position: absolute; top: 12px; right: 12px; width: 34px; height: 34px; border: 0; border-radius: 50%; background: transparent; color: var(--muted); cursor: pointer; display: grid; place-items: center; }
+.who-x:hover { background: var(--soft); color: var(--ink); }
+.who-x svg { width: 18px; height: 18px; stroke: currentColor; stroke-width: 1.8; fill: none; }
+.who-head { display: flex; align-items: center; gap: 14px; }
+.who-av { width: 56px; height: 56px; border-radius: 50%; background: #0B1F4D; color: #F5C400; display: grid; place-items: center; font: 800 19px var(--f-sans); letter-spacing: .02em; flex: none; }
+.who-head b { display: block; font-size: 18px; }
+.who-head small { display: block; color: var(--muted); font-size: 14px; margin-top: 2px; }
+.who-p { margin: 0; color: var(--ink-2); line-height: 1.55; }
+.who-dlg .idl-in .btn { margin-top: 4px; }
+.who-dlg .idl-in .btn.primary { margin-top: 8px; }
